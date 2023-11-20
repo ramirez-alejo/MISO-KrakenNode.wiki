@@ -23,7 +23,7 @@
 
 ### Contras
 * Aunque genera un reporte es un poco difícil de entender 
-* No permite comprar todas las imágenes de un directorio, se deben configurar a mano en la configuración o generar la configuración automáticamente con un script
+* No permite comparar todas las imágenes de un directorio, se deben configurar a mano en la configuración o generar la configuración automáticamente con un script
 * Aunque cuenta con documentación, esta es un poco reducida y casi no tiene ejemplos prácticos  
 
 
