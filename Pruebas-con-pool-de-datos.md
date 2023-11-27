@@ -5,17 +5,17 @@ Para la generación de datos destinados al pool de datos a priori, se empleó la
 
 ### datos-members:
 
-`crear_miembro_datos_erroneos.csv`: Este archivo contiene datos que no cumplen con las validaciones requeridas por los campos del formulario de creación/edición  de miembros.
+- `crear_miembro_datos_erroneos.csv`: Este archivo contiene datos que no cumplen con las validaciones requeridas por los campos del formulario de creación/edición  de miembros.
 
-`datos_miembros.csv`: Contiene datos correctos destinados a la creación/edición de miembros.
+- `datos_miembros.csv`: Contiene datos correctos destinados a la creación/edición de miembros.
 
 ### datos-tags:
 
-`datos_prueba_tag_ghost.csv`:
+- `datos_prueba_tag_ghost.csv`:
 
 Este archivo incluye datos correctos para la creación/edición de tags.
 
-`datos_tag_fail.csv`: Por otro lado, este archivo alberga datos incorrectos, los cuales no cumplen con las validaciones necesarias para la creación/edición de tags.
+- `datos_tag_fail.csv`: Por otro lado, este archivo alberga datos incorrectos, los cuales no cumplen con las validaciones necesarias para la creación/edición de tags.
 
 Estos conjuntos de datos proporcionan una variedad de escenarios para realizar pruebas exhaustivas en relación con la creación y edición de miembros y tags en el sistema.
 
