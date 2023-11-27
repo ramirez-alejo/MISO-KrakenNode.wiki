@@ -30,6 +30,13 @@ Si se busca generar nuevos conjuntos de datos de prueba, se pueden emplear los s
 
 - [Generar archivo datos_tag_fail.csv](https://my.api.mockaroo.com/datos_tag_fail.csv?key=3ce5ced0)
 
+### Estrategia de generación de escenarios
+
+Los datos obtenidos a través de los API's fueron empleados para crear diversos escenarios utilizando el formato Scenario Outline de Gherkin. Este enfoque nos permitió reutilizar nuestro código de manera eficiente, ya que pudimos validar múltiples situaciones simplemente modificando los datos de entrada. 
+
+Ejemplo:  
+![image](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142703349/8f7db848-13af-4651-a8f9-b709173f7e2d)
+
 
 | Feature | Escenario | 
 |---------|-----------|
