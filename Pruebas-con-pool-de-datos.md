@@ -58,6 +58,12 @@ Si se busca generar nuevos conjuntos de datos de prueba, se pueden emplear los s
 |Tags|En la edición del tag, con color en formato incorrecto  debe presentar el mensaje de error  en pantalla:'The colour should be in valid hex format' |
 |Tags|En la edición del tag, con slug mayor a 191 caracteres , debe presentar el mensaje de error  en pantalla:'URL cannot be longer than 191 characters.' |
 |Tags|En la edición del tag, con descripción mayor a 500 caracteres , debe presentar el mensaje de error en pantalla:'Description cannot be longer than 500 characters.' |
+|members|No debe agregar miembro con correo vacío|
+|members|No debe agregar miembro con correo en un formato no peritido|
+|members|No debe agregar miembro con nota mayor a 500 caracteres|
+|members|Al agregar miembro con correo vacío , debe presentar el mensaje de error  en pantalla:'Please enter an email.'|
+|members|Al agregar miembro con correo en un formato no permitido:'Invalid Email.'|
+|members|Al agregar miembro con nota mayor a 500 caracteres, debe presentar el mensaje de error  en pantalla:'Note is too long.'|
 ## Dinámicos
 Para la generación de los datos dinámicos hicimos uso de [Mockaroo](https://mockaroo.com/), los escenarios que se listan a continuación fueron implementados usando Kraken, obtenemos los valores que vamos a usar en la prueba antes iniciar, al tenerlos disponibles durante todo el escenario nos facilita hacer la comparación de estos valores para verificar que los escenarios se ejecutaran correctamente.
 
