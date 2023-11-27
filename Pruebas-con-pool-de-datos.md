@@ -4,6 +4,8 @@
 ## Dinámicos
 Para la generación de los datos dinámicos hicimos uso de [Mockaroo](https://mockaroo.com/), los escenarios que se listan a continuación fueron implementados usando Kraken, obtenemos los valores que vamos a usar en la prueba antes iniciar, al tenerlos disponibles durante todo el escenario nos facilita hacer la comparación de estos valores para verificar que los escenarios se ejecutaran correctamente.
 
+Los archivos de los escenarios se pueden encontrar dentro la ruta `/Kraken/escenarios`
+
 | Feature | Escenario | 
 |---------|-----------|
 |Tags|Crear con nombre vacio|
