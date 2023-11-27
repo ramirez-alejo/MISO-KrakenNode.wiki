@@ -121,7 +121,24 @@ Se genero un mock API en Mockaroo que genera un pool de datos que se guarda en m
 
 En Cypress se generaron outlines de escenarios con datos apriori para lograr generar cada una de las etiquetas dentro del post, pero se usó **Faker** para que los contenidos en cada prueba fueran aleatorios y diferentes.
 | Feature | Escenario |
-| --- | --- | 
+| --- | --- |
+| Member | Crear un nuevo miembro |
+| Member | Elminar un miembro |
+| Member | Impersonar un miembro |
+| Menu | Agragar un nuevo link al menu |
+| Menu | Eliminar un link del menu |
+| Pages | Asociar tag |
+| Pages | Crear |
+| Pages | Crear un draft|
+| Pages | Des-Publicar página|
+| Pages | Editar página |
+| Pages | Eliminar |
+| Post | Asociar tag |
+| Post | Crear |
+| Post | Crear un draft|
+| Post | Des-Publicar página|
+| Post | Editar página |
+| Post | Eliminar |
 | Post | Creación de callout |
 | Post | Creación de caja de markdown |
 | Post | Creación de codeblock |
@@ -136,5 +153,6 @@ En Cypress se generaron outlines de escenarios con datos apriori para lograr gen
 | Post | Creación de heading 5 |
 | Post | Creación de heading 6 |
 | Post | Creación de párrafo |
-
-<descrpción y escenarios>
+| Tags | Crear un tag|
+| Tags | Eliminar un tag|
+| Tags | Editar un tag |
