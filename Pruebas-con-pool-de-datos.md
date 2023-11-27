@@ -29,6 +29,35 @@ Si se busca generar nuevos conjuntos de datos de prueba, se pueden emplear los s
 - [Generar archivo datos_prueba_tag_ghost.csv](https://my.api.mockaroo.com/datos_prueba_tag_ghost.csv?key=3ce5ced0)
 
 - [Generar archivo datos_tag_fail.csv](https://my.api.mockaroo.com/datos_tag_fail.csv?key=3ce5ced0)
+
+
+| Feature | Escenario | 
+|---------|-----------|
+|Tags| Crear tag con nombre corto y descripción vacía |
+|Tags| Crear tag con nombre compuesto de espacios y descripción  |
+|Tags| Crear tag con nombre de 190 caracteres (límite máximo permitido) y descripción  |
+|Tags| Editar tag Descripción vacía  |
+|Tags| Editar tag descripción  |
+|Tags| No debe crear tag con nombre de tag vacío  |
+|Tags| No debe crear tag con nombre mayor a 191 caracteres |
+|Tags| No debe crear tag con color en formato incorrecto|
+|Tags| No debe crear tag con slug mayor a 191 caracteres |
+|Tags| No debe crear tag con descripción mayor a 500 caracteres  |
+|Tags| No debe editar tag con nombre de tag vacío  |
+|Tags| No debe editar tag con nombre mayor a 191 caracteres |
+|Tags| No debe editar tag con color en formato incorrecto|
+|Tags| No debe editar tag con slug mayor a 191 caracteres |
+|Tags| No debe editar tag con descripción mayor a 500 caracteres  |
+|Tags| En la creación del tag ,con nombre de tag vacío,  debe presentar el mensaje de error  en pantalla:'You must specify a name for the tag.'|
+|Tags|En la creación del tag ,con nombre de tag mayor a 191 caracteres , debe presentar el mensaje de error en pantalla:'Tag names cannot be longer than 191 characters.'|
+|Tags|En la creación del tag ,con color en formato incorrecto  debe presentar el mensaje de error  en pantalla:'The colour should be in valid hex format' |
+|Tags|En la creación del tag ,con slug mayor a 191 caracteres , debe presentar el mensaje de error  en pantalla:'URL cannot be longer than 191 characters.' |
+|Tags|En la creación del tag ,con descripción mayor a 500 caracteres , debe presentar el mensaje de error en pantalla:'Description cannot be longer than 500 characters.' |
+|Tags|En la edición del tag, con nombre de tag vacío,  debe presentar el mensaje de error  en pantalla:'You must specify a name for the tag.'|
+|Tags|En la edición del tag, con nombre de tag mayor a 191 caracteres , debe presentar el mensaje de error en pantalla:'Tag names cannot be longer than 191 characters.'|
+|Tags|En la edición del tag, con color en formato incorrecto  debe presentar el mensaje de error  en pantalla:'The colour should be in valid hex format' |
+|Tags|En la edición del tag, con slug mayor a 191 caracteres , debe presentar el mensaje de error  en pantalla:'URL cannot be longer than 191 characters.' |
+|Tags|En la edición del tag, con descripción mayor a 500 caracteres , debe presentar el mensaje de error en pantalla:'Description cannot be longer than 500 characters.' |
 ## Dinámicos
 Para la generación de los datos dinámicos hicimos uso de [Mockaroo](https://mockaroo.com/), los escenarios que se listan a continuación fueron implementados usando Kraken, obtenemos los valores que vamos a usar en la prueba antes iniciar, al tenerlos disponibles durante todo el escenario nos facilita hacer la comparación de estos valores para verificar que los escenarios se ejecutaran correctamente.
 
