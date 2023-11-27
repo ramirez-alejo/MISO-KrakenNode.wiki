@@ -86,6 +86,11 @@ Los archivos de los escenarios se pueden encontrar en la ruta `/Kraken/escenario
 |Tags|Crear con descripción muy larga|
 |Tags|Crear con título de metadata muy largo|
 |Tags|Crear con descripción de metadata muy larga|
+|Tags|Crear con url de metadata invalida|
+|Tags|Crear con título de X-Card muy largo|
+|Tags|Crear con descripción de X-Card muy larga|
+|Tags|Crear con título de Facebook muy largo|
+|Tags|Crear con descripción de Facebook muy larga|
 | Page | Creacion de Drafts y eliminar |
 | Page | Creacion y verificacion de Page y eliminar |
 | Page | Eliminar Page |
