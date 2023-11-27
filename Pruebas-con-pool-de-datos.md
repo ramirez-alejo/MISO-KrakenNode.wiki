@@ -1,4 +1,5 @@
 # Listado de escenarios por tipo de datos de prueba
+Se llevaron a cabo 120 escenarios implemetando las 3 siguientes estrategias de generación de datos :
 ## a-priori
 <descrpción y escenarios>
 ## Dinámicos
