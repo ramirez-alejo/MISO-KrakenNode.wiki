@@ -72,11 +72,11 @@ Los archivos de los escenarios se pueden encontrar en la ruta `/Kraken/escenario
 | Page | creacion de Drafts sin autor |
 
 ## Aleatorios
-# (ii) pool de datos (pseudo)
+### (ii) pool de datos (pseudo)
 Para la funcionalidad de Page y Post con Kraken, generando variables por medio de Faker y reutilizando estas variables dentro de algunos de los escenarios.
 
 
-##(iii) escenario aleatorio
+### (iii) escenario aleatorio
 Se genero un mock API en Mockaroo que genera un pool de datos que se guarda en memoria, y de ahi se seleccion una fila de manera aleatoria, no se reautilizan variables dentro del escenario
 
 En Cypress se generaron outlines de escenarios con datos apriori para lograr generar cada una de las etiquetas dentro del post, pero se usó **Faker** para que los contenidos en cada prueba fueran aleatorios y diferentes.
