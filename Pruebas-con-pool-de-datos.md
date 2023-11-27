@@ -1,4 +1,4 @@
-# Listado de escenarios por tipo datos de prueba
+# Listado de escenarios por tipo de datos de prueba
 ## a-priori
 <descrpción y escenarios>
 ## Dinámicos
