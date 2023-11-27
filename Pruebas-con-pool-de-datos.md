@@ -80,7 +80,8 @@ Para la funcionalidad de Page y Post con Kraken, generando variables por medio d
 Se genero un mock API en Mockaroo que genera un pool de datos que se guarda en memoria, y de ahi se seleccion una fila de manera aleatoria, no se reautilizan variables dentro del escenario
 
 En Cypress se generaron outlines de escenarios con datos apriori para lograr generar cada una de las etiquetas dentro del post, pero se usó **Faker** para que los contenidos en cada prueba fueran aleatorios y diferentes.
-| Feature | Escenario !
+| Feature | Escenario |
+| --- | --- | 
 | Post | Creación de callout |
 | Post | Creación de caja de markdown |
 | Post | Creación de codeblock |
