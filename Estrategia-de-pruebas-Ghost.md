@@ -36,3 +36,20 @@ La url del ambiente es: [https://equipo16-568.azurewebsites.net/](https://equipo
 ![image](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142316821/7f8ff730-c0cd-49f3-a7b6-3f3fd695e71f)
 
 [Descargar modelo de GUI](https://drive.google.com/file/d/1AYVidLh77P6LjHg0-inSmj3sKnX7BL47/view?usp=sharing)
+
+## 2. Contexto de la estrategia de pruebas
+### 2.1 Objetivos
+- Mediante pruebas manuales explorar la aplicación y verificar que el comportamiento del administrador de Ghost y del sitio de miembros funcione correctamente.
+- Realizar pruebas de reconocimiento automáticas y sin sesgos para aumentar la cobertura de las pruebas.
+- Cubrir con pruebas automatizadas de extremo a extremo las secciones más sensibles de la aplicación.
+- Implementar pruebas de regresión visual para identificar posibles diferencias significativas entre versiones de navegadores.
+- Probar la aplicación con datos aleatorios para identificar posibles errores al momento de ingresar datos inesperados en los campos.
+- Consolidar el inventario de casos de pruebas de la aplicación para desarrollos futuros.
+
+### 2.2 Duración de la iteración de pruebas:
+El tiempo de la iteración será de **8 semanas**.
+
+El esfuerzo de nuestro equipo de automatización de pruebas será repartido de la siguiente manera:
+- Pruebas de exploración manual: 32 horas
+- 
+
