@@ -61,7 +61,7 @@ El esfuerzo de nuestro equipo de automatización de pruebas será repartido de l
 Esfuerzo total del equipo: 256 horas.
 
 ### 2.3 Presupuesto de pruebas:
-
+####2.3.1 Recursos humanos
 El proyecto contará con 4 ingenieros senior de automatización de pruebas.
 
 El salario mensual estimado para cada ingeniero será de COP 5.100.000.
@@ -89,4 +89,29 @@ Sabemos que el proyecto necesitará de personas con experiencia en varias herram
 El equipo tendrá una dedicación de 256 horas para el proyecto.
 
 Costo total = COP 30.380 X 256 horas = **COP 7.777.280**
+
+### 2.3.2 Recursos computacionales
+
+#### Servidores
+En la siguiente imagen presentamos los recursos de AWS que se utilizarán para la ejecución de la estrategia de purebas.
+
+![image](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142316821/8ca12d07-064d-404c-94c0-304c07dad74d)
+
+El costo mensual será de USD 532.24
+
+El costo por los dos meses que cubrirían las 8 semanas del proyecto sería de USD 1064.48
+
+Los servidores se necesitarán a partir de la semana 2, por lo tanto, asumiendo un consumo lineal, necesitaremos lo proporcional a 7 semanas de cómputo (87.5% del total)
+
+**El costo aproximado de los servidores será: USD 931.42**
+
+El costo en COP asumiendo una tasa de cambio de $4.100: **COP 3.818.822**
+
+#### Equipos de cómputo de los ingenieros.
+
+No se cargarán al proyecto el costo de equipos ni licencias, ya que con los equipos actuales se tendrá capacidad para realizar las actividades del proyecto.
+
+
+
+
 
