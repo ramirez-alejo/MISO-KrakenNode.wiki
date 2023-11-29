@@ -50,6 +50,43 @@ La url del ambiente es: [https://equipo16-568.azurewebsites.net/](https://equipo
 El tiempo de la iteración será de **8 semanas**.
 
 El esfuerzo de nuestro equipo de automatización de pruebas será repartido de la siguiente manera:
-- Pruebas de exploración manual: 32 horas
-- 
+- Planeación y kickoff: 8 horas
+- Pruebas de exploración manual: 16 horas
+- Pruebas de reconocimiento aleatorias: 24 horas
+- Pruebas de regresión visual: 64 horas
+- Pruebas e2e: 64 horas
+- Pruebas de validación con datos aleatorios: 48 horas
+- Análisis de resultados y documentación 16 horas
+
+Esfuerzo total del equipo: 256 horas.
+
+### 2.3 Presupuesto de pruebas:
+
+El proyecto contará con 4 ingenieros senior de automatización de pruebas.
+
+El salario mensual estimado para cada ingeniero será de COP 5.100.000.
+
+Los salarios de referencia encontrados fueron:
+| Portal | Cargo | Valor  Mes| Fuente |
+| --- | --- | ---: | --- |
+| Glassdoor | QA Tester | entre 3M a 5M | [url](https://www.glassdoor.com.ar/Sueldos/bogota-qa-tester-sueldo-SRCH_IL.0,6_IM1064_KO7,16.htm#:~:text=%C2%BFCu%C3%A1nto%20gana%20un%20Qa%20tester,555%20en%20Bogota.) |
+| Talent | Tester | 2.7M |  [url](https://co.talent.com/salary?job=tester) |
+| Indeed | Tester | 5.1M | [url](https://co.indeed.com/career/tester/salaries) |
+
+Sabemos que el proyecto necesitará de personas con experiencia en varias herramientas de automatización y experiencia demostrada. Por lo tanto tomaremos la referencia más alta de las búsquedas realizadas.
+
+#### Cálculo del costo por hora del equipo de automatizadores
+
+| Rubro | Valor  |
+| --- | ---: |
+| Salario nominal mensual  | 5.100.000  |
+| Salario por hora (235h/mes) | 21.700 |
+| Costo prestacional 40% | 8.680 |
+| **Costo por hora** | **30.380** |
+
+#### Costo total del equipo
+
+El equipo tendrá una dedicación de 256 horas para el proyecto.
+
+Costo total = COP 30.380 X 256 horas = **COP 7.777.280**
 
