@@ -10,5 +10,5 @@ Ghost es mantenido por **Ghost Foundation**, quienes son una organización sin �
 
 El objetivo de Ghost es que los creadores de contenidos profesionales puedan crecer su negocio, a partir de uan app que les permita crear, compartir y crear una comunidad que se pueda suscribir a los contenidos de su interés.
 
-Instalamos Ghost:5.68.0 en una máquina virtual de Azure
+Para el objeto de la ejecución de las pruebas, tenemos este ambiente en Azure donde se instaló una imagen de Ghost:5.68.0.
 
