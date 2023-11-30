@@ -1,6 +1,6 @@
 
 
-Identificador   de la prueba | Fecha      (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento     (Func., No func.) | Tipo de   escenario     (Positivo, Negativo, Mix) | Nombre del   escenario | Enlace a video   de la prueba | Errores   encontrados      (Id de las incidencias)
+| Id | Fecha | Autor/Tester | Funcionalidad | Requerimiento     (Func., No func.) | Tipo de   escenario     (Positivo, Negativo, Mix) | Nombre del   escenario | Enlace a video   de la prueba | Errores   encontrados      (Id de las incidencias)
 -- | -- | -- | -- | -- | -- | -- | -- | --
 1 | 2023-11-28 | Tester Senior 1 | Mostrar analiticas de usuario | Funcional | Positivo | Se muestra total   de miembros o usuarios para el filtro por defeco  de 30 dias | [Video](https://testingstoragealejandro.blob.core.windows.net/pruebas/Prueba1.gif) |  
 2 | 2023-11-28 | Tester Senior 3 | Mostrar analiticas de usuario | Funcional | Negativo | En el caso en que no se ha   registrado ningun miembro o usuario se debe mostrar un mensaje que indique   que se mostraran las analiticas cuando se suscriban usuarios | [Video](https://testingstoragealejandro.blob.core.windows.net/pruebas/Prueba2.gif) |  
