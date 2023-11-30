@@ -123,5 +123,19 @@ No se cargarán al proyecto el costo de equipos ni licencias, ya que con los equ
 | Funcionales | Integración | Probar que la aplicación tenga un comportamiento similar en Chrome, Firefox, Safari y Brave, con los viewports más comunes en dispositivos de escritorio usando las herramientas de regresión visual. |
 | Funcionales | Integración | Adicionar pruebas con datos aleatorios que puedan encontrar errores en casos extremos que nos ayuden a identificar posibles errores en los llenados de los formularios. |
 
+### 2.5 Distribución de esfuerzo
 
+A continuación presentamos el cronograma con las actividades por semana para la ejecución de la iteración de pruebas.
+
+| Actividad | Esfuerzo | Sem1 | Sem2 | Sem3 | Sem4 | Sem5 | Sem6 | Sem7 | Sem8 |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Planeación               | 08h | =08h= |  |  |  |  |  |  |  | 
+| Exploratorias manuales   | 08h | =08h= |  |  |  |  |  |  |  |
+| e2e nuevos escenarios    | 64h | =16h= | =16h= | =16h= | =16h=  |  |  |  |  |
+| Ripper                   | 24h |       | =16h= | =08h= |  |  |  |  |  |  |
+| Regresion visual         | 64h |       |       | =08h= | =08h=  | =08h=  |  |  |  |  |
+| Pruebas datos aleatorios |     |       |       |       | =8h=  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
 
