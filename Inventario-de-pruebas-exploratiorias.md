@@ -36,6 +36,7 @@
 32 | 2023-12-02 | Tester Senior 2 | Configrar mailgun | Funcional | Negativo | Registrar datos incorrectos para mailgun |  | 
 33 | 2023-12-02 | Tester Senior 4 | Actualizar un Tag | Funcional | Positivo | Registrar un tag con el slug por defecto | [Video](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142688286/08572ca9-8d65-4df0-80d3-f237b0906e7a) | [Issue 15](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/15)
 34 | 2023-12-02 | Tester Senior 4 | Crear un Tag | Funcional | Positivo | Registrar un diligenciando datos de Facebook | [Video](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142688286/87465662-0348-4f73-97e3-e544f59068a2) | [Issue 17](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/17)
+35 | 2023-12-02 | Tester Senior 1 | Agendar un post | Funcional | Positivo | Agendar un posyt para su publicacion en una fecha futura| [Video](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142688286/87465662-0348-4f73-97e3-e544f59068a2) | [Issue 16](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/16)
 
 
 
