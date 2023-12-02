@@ -33,7 +33,7 @@
 29 |  2023-12-01 | Tester Senior 3 | Crear entorno Ghost | Funcional | Positivo| Se crea el entorno con datos correctos | [Video](https://drive.google.com/file/d/12f7SgWYbJAuMznFZpUYu1zTnUEIDm0Jp/view?usp=drive_link)|
 30|  2023-12-01 | Tester Senior 2 | Crear entorno Ghost | Funcional | Negativo | No permite crear entorno si datos son incorrectos | [Video](https://drive.google.com/file/d/1ORZhNVjnNwTFP033KSfSQNZVcB07nJOS/view?usp=drive_link)|
 31 | 2023-12-02 | Tester Senior 1 | Configurar mailgun | Funcional | Positivo | Registrar cuenta de mailgun para envío de newsletters |  |
-32 | 2023-12-02 | Tester Senior 2 | Configrar mailgun | Funcional | Negativo | Registrar datos incorrectos para mailgun |  |
+32 | 2023-12-02 | Tester Senior 2 | Configrar mailgun | Funcional | Negativo | Registrar datos incorrectos para mailgun |  | [Issue](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/12)
 
 
 
