@@ -28,8 +28,10 @@
 24 | 2023-12-01 | Tester Senior 4 | Modificar configuraciones generales | Funcional | Negativo |En modo oscuro, desde Settings - General se modifican las configuraciones generales con url de Facebook incorrecta |[Video](https://drive.google.com/file/d/1BEtg9BRM07FbRnxRELSWM6xaI6-aFw96/view?usp=sharing)|
 25 | 2023-12-01 | Tester Senior 3 | Anclar una página en el home | Funcional | Positivo | En modo oscuro, desde Settings - Navigation se agrega una nueva página  a la navegación del sitio| [Video](https://drive.google.com/file/d/1xCgdWEW_jHzq0Kip4nZQ1jvHIzTEfkKh/view?usp=drive_link)|
 26 |  2023-12-01 | Tester Senior 2 | Anclar una página en el home | Funcional | Negativo| En modo oscuro, desde Settings - Navigation se agrega una nueva página  a la navegación del sitio con label vacío | [Video](https://drive.google.com/file/d/1sPTix1oKs2tX311c3akGDvTMt-AqlwY8/view?usp=drive_link)|
-  
-
+27 |  2023-12-01 | Tester Senior 1 | Editar un post publicado | Funcional | Positivo | Se edita el contenido del post | [Video](https://drive.google.com/file/d/1vlDXytT06FePxDnzEUablYKmw_H9JBcM/view?usp=drive_link)|
+28 |  2023-12-01 | Tester Senior 4 | Editar un post publicado | Funcional | Negativo | Se edita el contenido del post | [Video](https://drive.google.com/file/d/1vlDXytT06FePxDnzEUablYKmw_H9JBcM/view?usp=drive_link)|
+29 |  2023-12-01 | Tester Senior 3 | Crear entorno Ghost | Funcional | Positivo| Se crea el entorno con datos correctos | [Video](https://drive.google.com/file/d/12f7SgWYbJAuMznFZpUYu1zTnUEIDm0Jp/view?usp=drive_link)|
+30|  2023-12-01 | Tester Senior 2 | Crear entorno Ghost | Funcional | Negativo | No permite crear entorno si datos son incorrectos | [Video](https://drive.google.com/file/d/1ORZhNVjnNwTFP033KSfSQNZVcB07nJOS/view?usp=drive_link)|
 
 
 
