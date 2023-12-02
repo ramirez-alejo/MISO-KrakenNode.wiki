@@ -23,7 +23,12 @@
 19 | 2023-11-29 | Tester Senior 3 | Eliminar Página | Funcional | Positivo | Se   puede eliminar una página usando el botón eliminar del panel derecho al   editar una página | [Video](https://testingstoragealejandro.blob.core.windows.net/pruebas/Prueba19.gif) |  
 20 | 2023-11-29 | Tester Senior 4 | Ver Etiquetas | Funcional | Positivo | Desde   el ménu principal se puede acceder a la lista de etiquetas disponibles | [Video](https://testingstoragealejandro.blob.core.windows.net/pruebas/Prueba20.gif) |  
 21 | 2023-11-29 | Tester Senior 4 | Editar Etiqueta | Funcional | Positivo | Desde   la lista de etiquetas se puede seleccionar una etiqueta y editar su nombre | [Video](https://testingstoragealejandro.blob.core.windows.net/pruebas/Prueba21.gif) |  
-22 | 2023-11-29 | Tester Senior 3 | Crear Etiqueta | Funcional | Positivo | Desde   la lista de etiquetas se puede crear una nueva etiqueta usando el botón   "Nueva Etiqueta" | [Video](https://testingstoragealejandro.blob.core.windows.net/pruebas/Prueba22.gif) |  
+22 | 2023-11-29 | Tester Senior 3 | Crear Etiqueta | Funcional | Positivo | Desde   la lista de etiquetas se puede crear una nueva etiqueta usando el botón   "Nueva Etiqueta" | [Video](https://testingstoragealejandro.blob.core.windows.net/pruebas/Prueba22.gif) |
+23 | 2023-12-01 | Tester Senior 1 | Modificar configuraciones generales | Funcional | Positivo |En modo oscuro, desde Settings - General se modifican las configuraciones generales |[Video](https://drive.google.com/file/d/1w2OTR-jCIDqfBVzE1PeDgLU9hOeDWbA_/view?usp=sharing)|
+24 | 2023-12-01 | Tester Senior 4 | Modificar configuraciones generales | Funcional | Negativo |En modo oscuro, desde Settings - General se modifican las configuraciones generales con url de Facebook incorrecta |[Video](https://drive.google.com/file/d/1BEtg9BRM07FbRnxRELSWM6xaI6-aFw96/view?usp=sharing)|
+25 | 2023-12-01 | Tester Senior 3 | Anclar una página en el home | Funcional | Positivo | En modo oscuro, desde Settings - Navigation se agrega una nueva página  a la navegación del sitio| [Video](https://drive.google.com/file/d/1xCgdWEW_jHzq0Kip4nZQ1jvHIzTEfkKh/view?usp=drive_link)|
+26 |  2023-12-01 | Tester Senior 2 | Anclar una página en el home | Funcional | Negativo| En modo oscuro, desde Settings - Navigation se agrega una nueva página  a la navegación del sitio con label vacío | [Video](https://drive.google.com/file/d/1sPTix1oKs2tX311c3akGDvTMt-AqlwY8/view?usp=drive_link)|
+  
 
 
 
