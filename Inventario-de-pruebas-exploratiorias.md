@@ -34,7 +34,7 @@
 30|  2023-12-01 | Tester Senior 2 | Crear entorno Ghost | Funcional | Negativo | No permite crear entorno si datos son incorrectos | [Video](https://drive.google.com/file/d/1ORZhNVjnNwTFP033KSfSQNZVcB07nJOS/view?usp=drive_link)|
 31 | 2023-12-02 | Tester Senior 1 | Configurar mailgun | Funcional | Positivo | Registrar cuenta de mailgun para envío de newsletters |  | [Issue 12](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/12)  [Issue 13](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/13) [Issue 14](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/14)| 
 32 | 2023-12-02 | Tester Senior 2 | Configrar mailgun | Funcional | Negativo | Registrar datos incorrectos para mailgun |  | 
-33 | 2023-12-02 | Tester Senior 4 | Actualizar un Tag | Funcional | Negativo | Registrar un tag con el slug por defecto | [Video](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142688286/08572ca9-8d65-4df0-80d3-f237b0906e7a) | [Issue 15](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/15)
+33 | 2023-12-02 | Tester Senior 4 | Actualizar un Tag | Funcional | Positivo | Registrar un tag con el slug por defecto | [Video](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142688286/08572ca9-8d65-4df0-80d3-f237b0906e7a) | [Issue 15](https://github.com/ramirez-alejo/MISO-KrakenNode/issues/15)
 
 
 
