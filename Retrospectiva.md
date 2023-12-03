@@ -1,5 +1,5 @@
 # Retrospectiva grupo 16
-Link a la retropectiva [retrospectiva](https://app.mural.co/t/desarrollowebequipo317802/m/desarrollowebequipo317802/1701568757120/265b8c6fb10cbf435633b0094dcaf532fb871e1f?sender=u53bb549fd545ffd19a693645)
+Link a la[retrospectiva](https://app.mural.co/t/desarrollowebequipo317802/m/desarrollowebequipo317802/1701568757120/265b8c6fb10cbf435633b0094dcaf532fb871e1f?sender=u53bb549fd545ffd19a693645)
 
 ## DAKI
 
