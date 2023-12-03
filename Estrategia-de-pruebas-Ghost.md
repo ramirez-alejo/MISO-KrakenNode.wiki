@@ -35,8 +35,7 @@ La url del ambiente es: [https://equipo16-568.azurewebsites.net/](https://equipo
 ![image](https://github.com/ramirez-alejo/MISO-KrakenNode/assets/142316821/7f8ff730-c0cd-49f3-a7b6-3f3fd695e71f)
 
 [Descargar modelo de GUI](https://drive.google.com/file/d/1AYVidLh77P6LjHg0-inSmj3sKnX7BL47/view?usp=sharing)
-
-# 2. Contexto de la estrategia de pruebas
+2. Contexto de la estrategia de pruebas
 ## 2.1 Objetivos
 - Mediante pruebas manuales explorar la aplicación y verificar que el comportamiento del administrador de Ghost y del sitio de miembros funcione correctamente.
 - Realizar pruebas de reconocimiento automáticas y sin sesgos para aumentar la cobertura de las pruebas.
@@ -130,8 +129,8 @@ A continuación presentamos el cronograma con las actividades por semana para la
 | Actividad | Esfuerzo | Sem1 | Sem2 | Sem3 | Sem4 | Sem5 | Sem6 | Sem7 | Sem8 |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Planeación               | 08h | =08h= |       |       |       |       |       |       |       | 
-| Exploratorias manuales   | 16h | =16h= | =08h= |       |       |       |       |       |       |
-| e2e nuevos escenarios    | 56h | =08h= | =16h= | =12h= | =04h= |       |       |       |       |
+| Exploratorias manuales   | 24h | =16h= | =08h= |       |       |       |       |       |       |
+| e2e nuevos escenarios    | 48h | =08h= | =16h= | =12h= | =04h= |       |       |       |       |
 | Ripper                   | 32h |       | =08h= | =08h= | =08h= | =08h= |       |       |       |
 | Regresion visual         | 40h |       |       | =08h= | =08h= | =08h= | =08h= | =08h= |       |
 | Pruebas datos aleatorios | 48h |       |       |       | =08h= | =08h= | =16h= | =16h= |       |
