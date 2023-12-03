@@ -130,8 +130,8 @@ A continuación presentamos el cronograma con las actividades por semana para la
 | Actividad | Esfuerzo | Sem1 | Sem2 | Sem3 | Sem4 | Sem5 | Sem6 | Sem7 | Sem8 |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Planeación               | 08h | =08h= |       |       |       |       |       |       |       | 
-| Exploratorias manuales   | 16h | =08h= | =08h= |       |       |       |       |       |       |
-| e2e nuevos escenarios    | 56h | =16h= | =16h= | =12h= | =04h= |       |       |       |       |
+| Exploratorias manuales   | 16h | =16h= | =08h= |       |       |       |       |       |       |
+| e2e nuevos escenarios    | 56h | =08h= | =16h= | =12h= | =04h= |       |       |       |       |
 | Ripper                   | 32h |       | =08h= | =08h= | =08h= | =08h= |       |       |       |
 | Regresion visual         | 40h |       |       | =08h= | =08h= | =08h= | =08h= | =08h= |       |
 | Pruebas datos aleatorios | 48h |       |       |       | =08h= | =08h= | =16h= | =16h= |       |
