@@ -16,7 +16,13 @@
 
 
 ### Ejecución:
+Para ejecutar Kraken debe verificar que se encuentre en la carpeta `/Kraken` desde el root del repositorio y
 
-Para ejecutar las pruebas se deben seguir los pasos descritos en el readme del repositorio, con una unica diferencia, el comando para ejecutar uncamente los escenarios de la semana 1 del proyecto final es el siguiente: `npm start 1` esto realizara el filtro para ejecutar unicamente los escenarios que corresponden a la semana 1.
+use el comando: npm start 1 (Si desea ejecutar las pruebas desarrolladas para la semana  del proyecto)
+o
+use el comando: npm start (Si desea ejecutar todas las pruebas) 
+
+Este comando copia uno a uno los feature files de la carpeta /escenarios a la carpeta /features y ejecuta los tests tomando las capturas de pantalla en la carpeta reports/screenshots.
+Si se envio el parametro de la semana (Por Ejemplo 1) se filtraran los test apara la semana dada
 
 
