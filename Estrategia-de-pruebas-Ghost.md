@@ -48,12 +48,12 @@ El tiempo de la iteración será de **8 semanas**.
 
 El esfuerzo de nuestro equipo de automatización de pruebas será repartido de la siguiente manera:
 - Planeación y kickoff: 8 horas
-- Pruebas de exploración manual: 16 horas
-- Pruebas de reconocimiento aleatorias: 24 horas
-- Pruebas de regresión visual: 64 horas
-- Pruebas e2e: 64 horas
+- Pruebas de exploración manual: 24 horas
+- Pruebas e2e: 40 horas
+- Pruebas de reconocimiento aleatorias: 32 horas
+- Pruebas de regresión visual: 40 horas
 - Pruebas de validación con datos aleatorios: 48 horas
-- Análisis de resultados y documentación 16 horas
+- Análisis de resultados y documentación 64 horas
 
 Esfuerzo total del equipo: 256 horas.
 
