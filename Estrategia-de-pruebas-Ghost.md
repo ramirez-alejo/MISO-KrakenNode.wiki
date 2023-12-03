@@ -19,6 +19,7 @@ La url del ambiente es: [https://equipo16-568.azurewebsites.net/](https://equipo
 - Páginas (Pages)
 - Etiquetas (Tags)
 - Miembros
+- Configuración
 - Menú
 
 ## Diagrama de arquitectura
